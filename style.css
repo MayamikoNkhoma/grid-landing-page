@@ -5,3 +5,54 @@
 .attribution a {
   color: hsl(228, 45%, 44%);
 }
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+* {
+  margin: 0;
+}
+
+.visually-hidden {
+  position: absolute;
+  left: -10000px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+
+  &.skip-link:focus {
+    left: 0;
+    width: auto;
+    height: auto;
+    background: #fff;
+    padding: 10px;
+    border: 1px solid;
+  }
+}
+
+/*colors*/
+:root {
+  --c-white: hsl(0, 0%, 100%);
+  --c-blue200: hsl(224, 100%, 95%);
+  --c-blue400: hsl(220, 100%, 64%);
+  --c-blue600: hsl(228, 100%, 60%);
+  --c-blue700: hsl(228, 99%, 58%);
+  --c-black-overlay: hsla(0, 0%, 0%, 0.25);
+
+  --font: 'Inter', sans-serif;
+  --color-main-bg: var(--c-blue600);
+  --color-text: var(--c-white);
+  --color-Tlink: var(--c-white);
+  --color-Tlink-hover: var(--c-black-overlay);
+  --color-hover-bg: var(--c-blue400);
+  --color-drop-down: var(--c-black-overlay);
+  --color-white-border: var(--c-blue200);
+}
+
+/*fonts*/
+:root {
+  
+}
